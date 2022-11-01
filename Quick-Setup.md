@@ -65,3 +65,4 @@
 .  
 .  
 .
+# Mannual install
