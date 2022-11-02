@@ -17,10 +17,10 @@
 ![](https://i.imgur.com/uiR7iVj.png)
 
 
-- Installation fail - Wrong Path
+- Installation fail - Wrong Path  
 ![](https://i.imgur.com/IIrKaED.png)
 
-- Installation fail - Not latest installer. Please check your installer is latest.
+- Installation fail - Not latest installer. Please check your installer is latest.  
 ![](https://i.imgur.com/6DIX4nb.png)
 .  
 .  
